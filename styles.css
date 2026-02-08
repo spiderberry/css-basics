@@ -4,3 +4,12 @@ body {
     font-family: 'Roboto', sans-serif;
     line-height: 1.6;
 }
+
+/* Add this to styles.css */
+.answer-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
